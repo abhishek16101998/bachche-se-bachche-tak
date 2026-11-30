@@ -1,0 +1,15 @@
+{
+  "name": "bachche-se-bachche-tak",
+  "version": "0.1.0",
+  "description": "Voice-first library of student explanations in Hindi, Punjabi, English and Hinglish, approved by the teacher.",
+  "private": true,
+  "license": "MIT",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test tests/brain.test.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
